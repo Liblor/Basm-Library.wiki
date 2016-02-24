@@ -1,5 +1,9 @@
 #Overview
 
+* [I/O](#io)
+* [Typecast](#typecast)
+* [String](#string)
+
 ## Functions
 
 ### I/O
@@ -19,7 +23,7 @@
 | `strtoi`        |
 | `strtoui  `     |
 
-### Strings
+### String
 | basm_str.asm   |
 | --------------- |
 | `strcopy`       |
